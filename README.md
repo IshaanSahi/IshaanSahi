@@ -190,7 +190,7 @@ System Design           ████████░░░░░░░░░░  
 
 ---
 
-## 📈 GitHub Activity
+## 📊 GitHub Activity
 
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=IshaanSahi&show_icons=true&hide_border=true&rank_icon=github" height="170" />
@@ -198,7 +198,7 @@ System Design           ████████░░░░░░░░░░  
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=IshaanSahi&hide_border=true" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=IshaanSahi&hide_border=true" width="95%" />
 </p>
 
 ---
